@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "catch",
+  "name": "CATCH",
+  "author": "m0eak",
+  "version": "1.2.0",
+  "description": "5-lane Pac-Man wrap-around fruit catcher (left/right half touch + halfway speedup)",
+  "license": "MIT",
+  "mgm": "catch.mgm",
+  "preview": "preview.png",
+  "tags": [
+    "catch",
+    "arcade",
+    "mochivm",
+    "demo"
+  ]
+}
